@@ -1,47 +1,51 @@
 <h1 align="center">Hi 👋, I'm Muhammad Huzaifa</h1>
 <h3 align="center">A passionate Frontend Developer from Pakistan 🇵🇰</h3>
+
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y29kaW5nJTIwaW1hZ2V8ZW58MHx8MHx8fDA%3D" width="500" style="border-radius: 50px;" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=667EEA&center=true&vCenter=true&width=500&lines=Frontend+Developer;JavaScript+Enthusiast;Building+Modern+Web+Apps" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🌱 I’m currently learning **JavaScript**
-  
-- 💻 I love working on **Frontend Projects**
-  
-- 🤝 I’m looking for help with Sir Umair
-  
-- 👨‍💻 All of my projects are available at https://github.com/muhammadhuzaifa-webdeveloper
-  
-- 📫 How to reach me: **muhammadhuzaifa22056@gmail.com**
-  
-- ⚡ Fun fact: I love Coding 😎
-- Portfolio link :https://huzaifaportfolio-sa-shvs.netlify.app/
+- 🌱 **Current Learning Focus:** Currently mastering **JavaScript (ES6+)** and diving deep into modern web development practices to build interactive UI components.
+
+- 💻 **Core Expertise & Passion:** Passionate about designing and building clean, responsive, and user-centric **Frontend Web Applications**.
+
+- 🤝 **Mentorship & Guidance:** Actively refining my coding skills and software development concepts under the expert guidance of **Sir Umair**.
+
+- 👨‍💻 **Projects Showcase:** All of my work and projects are available at **[github.com/muhammadhuzaifa-webdeveloper](https://github.com/muhammadhuzaifa-webdeveloper)**
+
+- 📫 **How to reach me:** **[muhammadhuzaifa22056@gmail.com](mailto:muhammadhuzaifa22056@gmail.com)**
+
+- ⚡ **Fun Fact:** Coding isn't just a daily task for me—it's my passion! I love solving complex UI problems and turning creative layouts into real functional code. 😎
+
+- 🌐 **Portfolio Link:** **[huzaifaportfolio-sa-shvs.netlify.app](https://huzaifaportfolio-sa-shvs.netlify.app/)**
 
 ---
 
 ### 🛠️ Languages and Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,github,git,vscode,netlify" alt="Languages and Tools" />
 </p>
 
 ---
 
-<!--
-**mhammadhuzaifa-webdeveloper/MuhammadHuzaifa-webdeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 GitHub Stats
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammadhuzaifa-webdeveloper&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhuzaifa-webdeveloper&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadhuzaifa-webdeveloper&theme=tokyonight&hide_border=true" width="97%" alt="GitHub Streak" />
+</p>
+
+---
+
+<p align="center">
+  <i>⭐️ Designed with passion by <b>Muhammad Huzaifa</b></i>
+</p>
