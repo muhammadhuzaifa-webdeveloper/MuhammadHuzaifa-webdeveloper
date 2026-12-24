@@ -21,7 +21,7 @@
 
 - ⚡ **Fun Fact:** Coding isn't just a daily task for me—it's my passion! I love solving complex UI problems and turning creative layouts into real functional code. 😎
 
-- 🌐 **Portfolio Link:** **[huzaifaportfolio-sa-shvs.netlify.app](https://huzaifaportfolio-sa-shvs.netlify.app/)**
+- 🌐 **Portfolio Link:** **[huzaifaportfolio-sa-shvs.netlify.app](https://muhammad-huzaifa-dev-six.vercel.app/)**
 
 ---
 
